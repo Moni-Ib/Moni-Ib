@@ -1,6 +1,6 @@
 ## 👋 Hi, I'm Monica
 
-I am a 6th-semester Data Engineering and Data Science student at ITESO, passionate about working with data to extract insights and build data-driven solutions. I enjoy applying statistical analysis, programming, and machine learning techniques to real-world problems and continuously improving my technical skills.
+I am a 6th-semester Data Science Engineering student at ITESO, passionate about working with data to extract insights and build data-driven solutions. I enjoy applying statistical analysis, programming, and machine learning techniques to real-world problems and continuously improving my technical skills.
 
 ### Interests
 • Data Analysis & Visualization  
