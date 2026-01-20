@@ -1,16 +1,14 @@
-## Hi there 👋
+## 👋 Hi, I'm Monica
 
-<!--
-**Moni-Ib/Moni-Ib** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a 6th-semester Data Engineering and Data Science student at ITESO, passionate about working with data to extract insights and build data-driven solutions. I enjoy applying statistical analysis, programming, and machine learning techniques to real-world problems and continuously improving my technical skills.
 
-Here are some ideas to get you started:
+### Interests
+• Data Analysis & Visualization  
+• Machine Learning & Predictive Models  
+• Statistical Analysis   
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently
+• Working on academic projects using real-world datasets  
+• Developing models in Python  
+• Practicing SQL for data extraction and analysis  
+
